@@ -2,17 +2,10 @@ import pickle
 import streamlit as st
 import requests
 
-# def fetch_poster(movie_id):
-#     url = "https://api.themoviedb.org/3/movie/{}?api_key=2bf0487181d1c1a63d3989ee4c796dc1&language=en-US".format(movie_id)
-#     data = requests.get(url)
-#     data = data.json()
-#     poster_path = data['poster_path']
-#     full_path = "https://image.tmdb.org/t/p/w500/" + poster_path
-#     return full_path
 
 def fetch_poster(movie_id):
     try:
-        url = f"https://api.themoviedb.org/3/movie/{movie_id}?api_key=2bf0487181d1c1a63d3989ee4c796dc1&language=en-US"
+        url = f"https://api.themoviedb.org/3/movie/{movie_id}?api_key={YOUR_API_KEY}&language=en-US"
         response = requests.get(url, timeout=5)
 
         # check if request succeeded
