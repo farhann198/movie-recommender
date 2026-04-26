@@ -40,16 +40,6 @@ The recommendation is based on:
 
 ---
 
-## 📂 Project Structure
-
-```
-app/
-movie-recommender-system.ipynb
-movies.csv
-similarity.pkl (ignored - large file)
-```
-
----
 
 ## 🚀 How to Run
 
